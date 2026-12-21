@@ -1,0 +1,22 @@
+{
+  "role": {
+    "name": "ZANALYTIC_PRIV_PLANT_1010",
+    "object_privileges": [
+      {
+        "name": "INV_CV",
+        "type": "VIEW",
+        "privileges": [
+          "SELECT"
+        ]
+      }
+    ],
+    "schema_analytic_privileges": [
+      {
+        "schema_reference": "TEST_CALC_VIEWS_HDI_DB_1",
+        "privileges": [
+          "INV_1010"
+        ]
+      }
+    ]
+  }
+}
